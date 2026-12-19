@@ -1,141 +1,133 @@
 # IT Help Desk Analytics
 
-An end-to-end data analytics project that analyzes IT support tickets to evaluate operational performance, SLA compliance, resolution efficiency, customer satisfaction, and escalation trends.
+**An End-to-End Data Analytics Project Using Python, MySQL & Power BI**
 
-## Project Overview
+## 1. Project Overview
 
-IT support teams need to resolve tickets efficiently while maintaining service quality and meeting Service Level Agreements (SLAs). This project analyzes **5,000 IT help desk tickets** to identify performance gaps, understand ticket patterns, and generate actionable business insights using Python, SQL, MySQL, and Power BI.
+IT Help Desk Analytics is a data analytics project designed to evaluate IT support operations by analyzing 5,000 support tickets.
 
-## Objectives
+The project focuses on identifying ticket trends, measuring resolution efficiency, monitoring SLA compliance, and understanding employee satisfaction.
 
-- Analyze IT help desk ticket trends and operational performance.
-- Measure SLA compliance and identify potential service bottlenecks.
-- Evaluate resolution time, customer satisfaction, and escalation rates.
-- Compare ticket volumes and performance across categories, priorities, and support tiers.
-- Build an interactive Power BI dashboard for data-driven decision-making.
+The objective is to transform raw support ticket data into meaningful business insights that can help organizations improve IT service delivery.
 
-## Tools and Technologies
+## 2. Dashboard Preview
 
-- **Python:** Data cleaning, preprocessing, and exploratory data analysis
-- **Pandas and NumPy:** Data manipulation and analysis
-- **Matplotlib and Seaborn:** Data visualization
-- **MySQL:** Data storage and SQL-based analysis
-- **SQL:** Aggregations, filtering, and business KPI calculations
-- **Power BI:** Interactive dashboard, KPI cards, charts, and slicers
-- **Git and GitHub:** Version control and project documentation
+![IT Help Desk Analytics Dashboard](assets/dashboard.png)
 
-## Key Performance Indicators (KPIs)
+## 3. Key Performance Indicators (KPIs)
 
-| KPI | Result |
+| Metric | Result |
 |---|---:|
 | Total Tickets | 5,000 |
 | Closed Tickets | 3,877 |
-| Average Resolution Time | 12.30 hours |
-| Average Customer Satisfaction | 4.48 / 5 |
+| Average Resolution Time | 12.30 Hours |
+| Average Satisfaction | 4.48 / 5 |
 | SLA Compliance | 61.52% |
 | Reopen Rate | 4.30% |
 | Escalation Rate | 8.02% |
 
-*Note: KPI values reflect the analysis performed on the project dataset.*
+## 4. Tools & Technologies
 
-## Key Business Insights
+- **Python:** Data cleaning and exploratory data analysis.
+- **Pandas:** Data manipulation and processing.
+- **MySQL:** Database management and SQL queries.
+- **Power BI:** Interactive dashboard development and visualization.
+- **GitHub:** Version control and project documentation.
 
-1. **High ticket volume:** Network-related issues were the largest ticket category, with approximately 897 tickets.
-2. **Resolution bottleneck:** Security tickets had the longest average resolution time, at approximately 15.37 hours.
-3. **SLA performance gap:** Critical-priority tickets had an SLA compliance rate of approximately 48.62%.
-4. **Customer satisfaction:** Satisfaction scores generally declined as resolution time increased.
-5. **Support tier analysis:** Comparing L1, L2, and L3 performance helps identify differences in ticket handling and resolution efficiency.
+## 5. Project Workflow
 
-## Power BI Dashboard
+### Phase 1: Data Preparation
+- Worked with a dataset containing 5,000 IT support tickets.
+- Examined dataset structure and data types.
+- Identified missing values and inconsistencies.
 
-The Power BI dashboard provides an interactive view of help desk performance, including:
+### Phase 2: Data Cleaning Using Python
+- Handled missing values.
+- Checked duplicate records.
+- Identified invalid numerical values.
+- Checked date inconsistencies.
+- Standardized categorical values.
+- Exported the cleaned dataset.
 
-- KPI cards for ticket volume, resolution time, satisfaction, and SLA compliance
-- Ticket analysis by category and priority
-- Resolution-time and customer-satisfaction analysis
-- SLA performance and escalation trends
-- Interactive slicers for exploring ticket segments
+### Phase 3: Exploratory Data Analysis (EDA)
+Analyzed:
+- Ticket distribution by category.
+- Monthly ticket trends.
+- Average resolution time.
+- Customer satisfaction.
+- SLA compliance.
+- Ticket escalation and reopening patterns.
 
-### Dashboard Preview
+### Phase 4: SQL Analysis
+- Created the `IT_HelpDesk` database.
+- Created the `helpdesk_tickets` table.
+- Prepared the cleaned CSV for database import.
+- SQL data import and analytical queries are being finalized.
 
-*Dashboard screenshots will be added here.*
+### Phase 5: Power BI Dashboard
+Developed an interactive dashboard containing:
+- KPI cards.
+- Monthly ticket volume.
+- Tickets by category.
+- Average resolution time by category.
+- SLA compliance by priority.
+- Tickets by support level.
+- Customer satisfaction by category.
 
-<!-- After creating the screenshots folder and saving the image, uncomment the next line:
-![IT Help Desk Analytics Dashboard](assets/dashboard_overview.png)
--->
+Interactive filters:
+- Department.
+- Category.
+- Priority.
+- Support Level.
 
-## Project Structure
+## 6. Key Business Insights
+
+1. Network issues represent the largest ticket category, with 897 tickets.
+2. Security-related tickets have an average resolution time of approximately 15.37 hours.
+3. Critical-priority tickets have the lowest SLA compliance at 48.62%.
+4. Overall SLA compliance is 61.52%.
+
+These findings highlight opportunities to improve ticket prioritization, resolution efficiency, and service-level management.
+
+## 7. Project Structure
 
 ```text
-IT_help_desk/
+IT-Help-Desk-Analytics/
+│
+├── assets/
+│   └── dashboard.png
+│
 ├── data/
+│   ├── raw/
+│   └── processed/
+│
 ├── power bi/
-│   └── dashboard.pbix
+│
 ├── sql/
-│   └── helpdesk_analysis.sql
+│
 ├── src/
-│   ├── cleaned.py
-│   ├── dataset.py
-│   └── eda_analysis.py
-├── .gitignore
+│
 ├── README.md
-└── requirements.txt
+└── .gitignore
 ```
 
-## How to Run the Python Analysis
+## 8. Project Objective
 
-### 1. Clone the repository
+The main objective is to demonstrate an end-to-end data analytics workflow, starting with raw data preparation and cleaning and progressing through exploratory analysis, database management, and interactive business intelligence reporting.
 
-```bash
-git clone https://github.com/harshitagupta10130-ops/IT-Help-Desk-Analytics.git
-cd IT-Help-Desk-Analytics
-```
+## 9. Future Improvements
 
-### 2. Create and activate a virtual environment
+- Complete SQL analysis and database validation.
+- Expand agent performance analysis.
+- Add more detailed SLA monitoring.
+- Develop additional business-focused dashboard insights.
 
-```bash
-python -m venv venv
-```
+## 10. Author
 
-Windows PowerShell:
+**Harshita Gupta**
 
-```powershell
-.\venv\Scripts\Activate.ps1
-```
+GitHub: [harshitagupta10130-ops](https://github.com/harshitagupta10130-ops)
 
-### 3. Install dependencies
+---
 
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Run the analysis
-
-Review the Python scripts in the `src/` folder and run the relevant script according to its entry point and data-file requirements.
-
-### 5. Explore the Power BI dashboard
-
-Open `power bi/dashboard.pbix` in Microsoft Power BI Desktop.
-![IT Help Desk Analytics Dashboard](assets/dashboard_src.png)
-
-**Note:** The dataset is not necessarily included in the repository. You may need to supply the source data and update file paths before rerunning the analysis.
-
-## Skills Demonstrated
-
-- Data cleaning and preprocessing
-- Exploratory Data Analysis (EDA)
-- SQL querying and KPI calculations
-- Data visualization and dashboard development
-- Business performance analysis
-- Data storytelling and insight generation
-- Version control using Git and GitHub
-
-## Future Improvements
-
-- Add dashboard screenshots and a project demonstration.
-- Automate data refresh and KPI reporting.
-- Introduce deeper SLA breach and ticket-resolution analysis.
-- Develop predictive analytics for ticket resolution time.
-
-
-
+*Developed as a practical Data Analytics portfolio project.*
